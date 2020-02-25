@@ -13,7 +13,3 @@ Dopuszczamy możliwość realizacji więcej niż jednego projektu równocześnie
 [[Notatki ze spotkań]]
 
 [[Reguły]] no, kilka...
-
-## Project pages
-
-https://dataworkshop.github.io/dw-cracow-project/
