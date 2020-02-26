@@ -6,6 +6,8 @@
 Jak wyciągać składniki z kuchennych przepisów i je agregować? Jak z listy posiłków zrobić liste
 zakupów?
 
+Informacja na temat ostatnich postępów i zmian w projekcie znajduje się na stronie [[Notatki ze spotkań]]
+
 ## Inne rozwiązania
 
 "Wyciąganie" składników i ich ilości z przepisów w języku angielskim:
