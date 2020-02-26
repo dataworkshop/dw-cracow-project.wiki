@@ -1,5 +1,16 @@
 # Podstawy git
 
+Dokument w trakcie zmian!!!
+
+---
+
+Todo
+* Pracujemy na forku - opis jak założyć, o co chodzi
+* praca na forku - rozpisanie po kolei jak wygląda aż do pull request
+* jak aktualizować swój fork zmianami z głównego repo - rozpiska
+
+---
+
 ## Instalacja
 Należy pobrać plik instalacyjny z https://git-scm.com/ skrót SCM (Source Code Manager) oznacza narzędzie do zarządzania wersjami kodu źródłowego.
 
