@@ -1,6 +1,6 @@
-Wybieramy temat projektu do realizacji w ramach Krakowskiej Grupy Roboczej DataWorkshop. 
+Na naszej krakowskiej grupie pracujemy obecnie nad [[Projekt Przepisy]] - szczegóły na stronie projektu.
 
-Dopuszczamy możliwość realizacji więcej niż jednego projektu równocześnie. W takim przypadku (kiedy będzie taka potrzeba), zostaną utworzone dodatkowe repozytoria, jedno na projekt.
+W naszym repozytorium pracujemy za pomocą forków - robimy fork repozytorium do swojego konta GitHub a następnie zmiany które chcemy dodać do repozytorium projektowego wysyłamy jako pull request.
 
 ## Tematy projektów
 
