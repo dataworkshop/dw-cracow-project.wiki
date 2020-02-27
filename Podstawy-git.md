@@ -5,8 +5,14 @@ Dokument w trakcie zmian!!!
 ---
 
 Todo
+* czym jest git i github
+  * idea kontroli wersji
+  * branche, forki
 * Pracujemy na forku - opis jak założyć, o co chodzi
-* praca na forku - rozpisanie po kolei jak wygląda aż do pull request
+  * new fork
+  * new branch
+  * commiting to the branch
+  * pull request do upstream
 * jak aktualizować swój fork zmianami z głównego repo - rozpiska
 
 ---
