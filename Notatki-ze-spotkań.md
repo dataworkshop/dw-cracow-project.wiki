@@ -1,5 +1,32 @@
 *Najnowsze u góry*
 
+# 2020-03-04 (#10)
+Notatkę sporządził: Paweł
+
+Obecnych 16 osób
+
+## Cel spotkania
+Podczas spotkania budowaliśmy pierwsze działające pipeline - od zebrania przepisów ze stron z przepisami (za pomocą rozszerzenia do Chrome), przez przesłanie danych do serwera, scrapowanie stron na serwerze, aż po odesłanie "listy zakupów" zwrotnie do rozszerzenia w przeglądarce. Dane szły bez dalszej obróbki, chodziło o to żeby zobaczyć działanie całego procesu od początku do końca i przyjrzeć się "jakie klocki" są nam potrzebne. 
+
+Mając taki działający zestaw, możemy teraz pracować nad usprawnianiem jego fragmentów:
+- pisanie funkcji scrapujących to czego jeszcze nie scrapujemy (nowe strony)
+- wykrywanie składników potraw na stronach na których nie są one wydzielone (NLP Entity recognition)
+- grupowanie składników na liście zakupów (od najprostszych metod - np. alfabetycznie, po coraz bardziej rozwinięte klastrowanie)
+- wykrywanie i zamiana "nietypowych" składników na "typowe" na przykład "Budyń waniliowy bez cukry Winiary" na "Budyń waniliowy bez cukru"
+
+## Rzeczy organizacyjne do zrobienia po tym spotkaniu
+
+1) przygotować instrukcję dla nowych uczestników spotkań (slack, kanały, repozytorium)
+2) przygotować instrukcję do Git (fork, commit, push, pull request, update from upstream)
+
+## Zadanie domowe
+
+Przygotować *w swoim katalogu personal* gotowy serwer flask który będzie potrafił współpracować z pluginem w Chrome - odebrać dane i odesłać listę zakupów. Na początek może odsyłać cokolwiek. Zadanie z gwiazdką - przygotować scraper współparcujacy z tym serwerem. Na ten moment mamy gotowe scrapery do Kuchni Lidla, Przepisy.pl oraz Winiary, polecam zatem inną stronę. 
+
+Składniki potrzebne do tej pracy:
+1) Rozszerzenie Chrome: https://github.com/dataworkshop/dw-cracow-project/tree/master/personal/PawelDulak/recipes_shopping_list/chrome_extension
+2) Gotowy serwer Flask z obsługą scrapingu na "przepisy.pl": https://github.com/dataworkshop/dw-cracow-project/tree/master/personal/PawelDulak/recipes_shopping_list/recipes_server
+
 # 2020-02-19 (#9)
 Notatkę sporządził: Paweł
 
